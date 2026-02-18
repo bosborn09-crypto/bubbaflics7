@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BubbaFlics | Sports Photography</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Montserrat', sans-serif;
+}
+
+body {
+  background: #0d0d0d;
+  color: white;
+  overflow-x: hidden;
+}
+
+header {
+  height: 100vh;
+  background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.8)),
+  url('https://images.unsplash.com/photo-1517649763962-0c623066013b') center/cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 4rem;
+  font-weight: 900;
+  letter-spacing: 3px;
+}
+
+header p {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  opacity: 0.8;
+}
+
+.btn {
+  margin-top: 30px;
+  padding: 15px 40px;
+  background: #ff3c00;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 50px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: white;
+  color: #ff3c00;
+}
+
+section {
+  padding: 80px 10%;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+  text-align: center;
+  font-weight: 700;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.gallery img {
+  width: 100%;
+  border-radius: 15px;
+  transition: 0.4s;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+.about {
+  text-align: center;
+  max-width: 800px;
+  margin: auto;
+  line-height: 1.7;
+  font-size: 1.1rem;
+  opacity: 0.85;
+}
+
+.contact {
+  text-align: center;
+  max-width: 600px;
+  margin: auto;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 15px;
+  margin-top: 15px;
+  border-radius: 10px;
+  border: none;
+}
+
+button {
+  margin-top: 20px;
+  padding: 15px 40px;
+  background: #ff3c00;
+  border: none;
+  color: white;
+  font-weight: bold;
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  background: #111;
+  font-size: 0.9rem;
+  opacity: 0.6;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>BUBBAFLICS</h1>
+  <p>Capturing Speed. Power. Moments.</p>
+  <a href="#gallery" class="btn">View My Work</a>
+</header>
+
+<section id="gallery">
+  <h2 class="section-title">Game Time Moments</h2>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1505842465776-3d90f616310d" alt="">
+    <img src="https://images.unsplash.com/photo-1518604666860-9ed391f76460" alt="">
+    <img src="https://images.unsplash.com/photo-1518098268026-4e89f1a2cd8e" alt="">
+    <img src="https://images.unsplash.com/photo-1521412644187-c49fa049e84d" alt="">
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">About BubbaFlics</h2>
+  <div class="about">
+    BubbaFlics specializes in high-speed sports photography that freezes the intensity of the game.
+    From Friday night lights to championship moments, every shot captures energy, emotion, and impact.
+    Fast shutter. Sharp focus. Big energy.
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Book a Shoot</h2>
+  <div class="contact">
+    <form>
+      <input type="text" placeholder="Your Name">
+      <input type="email" placeholder="Your Email">
+      <textarea rows="5" placeholder="Tell me about your event"></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  © 2026 BubbaFlics Sports Photography | All Rights Reserved
+</footer>
+
+</body>
+</html>
